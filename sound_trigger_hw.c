@@ -70,6 +70,8 @@
 #include "st_common_defs.h"
 #include "sound_trigger_platform.h"
 #include "sound_trigger_hw.h"
+
+int dbg_trace_max_lab_reads = 0;
 #include "st_session.h"
 #include "st_hw_common.h"
 #include "st_hw_extn.h"
